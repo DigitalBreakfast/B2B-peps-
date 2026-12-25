@@ -43,10 +43,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       imageAlt: "Research-grade peptide vials on laboratory bench for commercial supply",
       tagline: "Portfolio Breadth",
       paragraphs: [
-        "We are continually expanding our catalogue across the areas driving interest in research peptides today, including metabolic and weight management research, recovery and regenerative research, longevity, aesthetics, performance and cognitive health.",
-        "We continually expand our catalogue to reflect emerging areas of interest, giving our customers access to new products and opportunities as the market evolves."
+        "We are continually expanding our catalogue across fields including metabolism, tissue regeneration, ageing, skin biology, muscle physiology and neurobiology.",
+        "Whether you are looking for an individual compound or building a broader research portfolio, our team can discuss availability, specifications and the documentation available for the products you need."
       ],
-      highlight: "Expanded access across 6+ core research domains.",
+      highlight: "Access to a growing catalogue across eight research and laboratory categories.",
       actionLabel: "Browse Product Catalogue",
       actionTarget: "products"
     },
@@ -58,10 +58,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       imageAlt: "International pharmaceutical supply chain professionals inspecting shipments",
       tagline: "International Logistics",
       paragraphs: [
-        "Sourcing research peptides internationally can be unpredictable. Suppliers can become unresponsive, change their pricing, discontinue products or disappear altogether, leaving businesses to continually reassess who they can trust and whether they're still getting the right products at the right price.",
-        "We've built relationships with established manufacturing and supply partners so that our customers don't have to manage that complexity themselves."
+        "Sourcing research peptides internationally can be unpredictable. Suppliers can change their pricing, discontinue products or become difficult to reach, leaving businesses to reassess where their next order will come from.",
+        "We've built relationships with established manufacturing and supply partners so our customers have one point of contact for sourcing, availability and fulfilment."
       ],
-      highlight: "We handle the sourcing. You can focus on what you're actually building with the products.",
+      highlight: "We handle the sourcing. You can focus on your business.",
       actionLabel: "View Supply & Logistics",
       actionTarget: "contact"
     },
@@ -73,11 +73,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       imageAlt: "Technical peptide specialists and engineers reviewing molecular specifications",
       tagline: "Technical Expertise",
       paragraphs: [
-        "The peptide market doesn't stand still.",
-        "New compounds, emerging research areas and increasingly sophisticated delivery solutions are continually entering the market. We actively look to stay close to these developments so that our customers can access the latest relevant products and solutions as the market evolves.",
-        "From emerging peptides to new ways of packaging and delivering established products, we keep looking for the developments that can give our partners an edge."
+        "New compounds, research areas and packaging formats continue to enter the market. We follow those developments so customers can discuss the options relevant to their work.",
+        "From checking a product specification to finding out whether batch documentation is available, we help partners get answers to practical questions before they order."
       ],
-      highlight: "What's next matters to us, so you don't have to discover it after everyone else.",
+      highlight: "Know what you're sourcing and what documentation comes with it.",
       actionLabel: "Explore Science & Resources",
       actionTarget: "science"
     },
@@ -90,10 +89,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       tagline: "Dedicated Support",
       paragraphs: [
         "We're building the business around being easy to work with.",
-        "From straightforward product orders to building a broader portfolio, accessing testing or developing branded products, we're here to provide responsive, hands on support at every stage.",
-        "You shouldn't have to navigate a maze of departments or chase multiple suppliers to get something done."
+        "From straightforward product orders to building a broader portfolio, arranging testing or developing branded packaging, we provide responsive, hands-on support at each stage.",
+        "As your requirements change, you can return to a team that already understands your specifications, documentation needs and ordering preferences."
       ],
-      highlight: "We're here to make your life easier, not add another layer of complexity.",
+      highlight: "A familiar point of contact from one order to the next.",
       actionLabel: "Speak With Our Team",
       actionTarget: "contact"
     },
@@ -105,11 +104,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       imageAlt: "Private label packaging, branding, and customized delivery solutions",
       tagline: "End-to-End Solutions",
       paragraphs: [
-        "Your requirements don't necessarily end when the peptide arrives.",
-        "We can also help customers access testing solutions, private labelling, branding, packaging and product delivery solutions, including injectable pen solutions.",
-        "By bringing more of these capabilities together, we make it easier for businesses to develop, present and deliver their peptide products without having to coordinate multiple specialist suppliers."
+        "We can help customers access testing, private labelling, branding and packaging services. Tell us which specifications, labels or packaging formats your research business requires, and we'll discuss the options available.",
+        "Bringing these services together makes it easier to coordinate an order without having to manage several specialist suppliers independently."
       ],
-      highlight: "More solutions. Less to coordinate.",
+      highlight: "Coordinate sourcing, labelling and packaging with one team.",
       actionLabel: "Explore Commercial Services",
       actionTarget: "services"
     },
@@ -121,10 +119,10 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
       imageAlt: "Quality control director inspecting analytical documentation and batch verification",
       tagline: "Quality & Economics",
       paragraphs: [
-        "Our established supply network and scale enable us to offer industry leading pricing across our growing research peptide portfolio.",
-        "For B2B customers, that means access to attractive product economics without having to constantly negotiate with multiple suppliers or chase the market for better rates."
+        "Documentation requirements vary from one research project to another. Some customers need a supplier specification before requesting a quotation. Others need a certificate of analysis for a particular batch or want to arrange independent testing.",
+        "Tell us what you need before placing your order. We'll confirm which documents are available, which batch they relate to and whether additional testing can be arranged."
       ],
-      highlight: "You focus on your business. We focus on keeping your supply competitive.",
+      highlight: "Clear information about the material you're ordering.",
       actionLabel: "Request Commercial Rates",
       actionTarget: "contact"
     }
@@ -167,27 +165,27 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
                 <h1 className={`font-sans text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.12] ${
                   isDark ? "text-slate-50" : "text-[#0B1B3D]"
                 }`}>
-                  More Than a Supplier.
+                  A Supply Partner for a
                 </h1>
                 <h2 className={`font-sans text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.12] ${
                   isDark ? "text-slate-100" : "text-[#0B1B3D]"
                 }`}>
-                  A Partner for a Fast Moving Market.
+                  Fast-Moving Market.
                 </h2>
               </div>
 
               {/* Teal Accent Divider */}
               <div className="w-16 h-1 bg-gradient-to-r from-teal-500 to-emerald-400 rounded-full" />
 
-              {/* Supporting Copy (Exact preserved text) */}
+              {/* Supporting Copy */}
               <div className={`space-y-4 text-base sm:text-lg font-normal leading-relaxed ${
                 isDark ? "text-neutral-300" : "text-slate-600"
               }`}>
                 <p>
-                  The research peptide market is evolving quickly. New products, formulations and delivery solutions are continually emerging, while sourcing internationally can bring its own challenges around reliability, pricing and consistency.
+                  The research peptide market is evolving quickly. New compounds, formulations and packaging formats continue to emerge, while sourcing internationally brings its own challenges around reliability, pricing and consistency.
                 </p>
                 <p>
-                  We&apos;ve built our business to take much of that complexity off your plate, giving you access to a growing product portfolio, industry leading pricing and practical solutions, while helping you stay ahead of what&apos;s next.
+                  We&apos;ve built our business to take much of that complexity off your plate. We bring together a growing product portfolio, competitive wholesale pricing and practical sourcing support, so you can spend more time on your own business.
                 </p>
               </div>
 
@@ -377,13 +375,13 @@ export default function PartnerWithUs({ onNavigate, onContactClick }: PartnerWit
                 <h2 className={`font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight ${
                   isDark ? "text-white" : "text-[#0B1B3D]"
                 }`}>
-                  Ready to simplify your peptide supply?
+                  Ready to Simplify Your Peptide Supply?
                 </h2>
-                
+
                 <p className={`font-normal text-sm sm:text-base leading-relaxed ${
                   isDark ? "text-neutral-300" : "text-slate-600"
                 }`}>
-                  Speak with our team to see how we can support your business.
+                  Speak with our team about your sourcing, documentation and wholesale supply requirements.
                 </p>
               </div>
 

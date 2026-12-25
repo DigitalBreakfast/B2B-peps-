@@ -42,13 +42,13 @@ export default function Header({ onNavClick, activePage }: HeaderProps) {
 
   // Mobile Products Accordion Categories
   const productCategories = [
-    { name: "Weight Management & Metabolic", slug: "weight-management" },
-    { name: "Recovery & Regeneration", slug: "recovery-regeneration" },
-    { name: "Longevity & Cellular Health", slug: "longevity" },
-    { name: "Growth Hormone & Performance", slug: "growth-hormone" },
-    { name: "Cognitive Health & Neurobiology", slug: "cognitive-health" },
-    { name: "Aesthetics, Skin & Hair", slug: "aesthetics" },
-    { name: "Hormonal & Sexual Health", slug: "hormonal-health" },
+    { name: "Metabolic Research", slug: "weight-management" },
+    { name: "Tissue Repair & Regeneration", slug: "recovery-regeneration" },
+    { name: "Ageing & Cellular Biology", slug: "longevity" },
+    { name: "Growth Hormone & Muscle Physiology", slug: "growth-hormone" },
+    { name: "Cognition & Neurobiology", slug: "cognitive-health" },
+    { name: "Skin & Hair Biology", slug: "aesthetics" },
+    { name: "Endocrine & Reproductive Biology", slug: "hormonal-health" },
     { name: "Research Support", slug: "research-support" },
   ];
 

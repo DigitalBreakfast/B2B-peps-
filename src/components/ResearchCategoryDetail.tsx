@@ -45,58 +45,16 @@ interface CategoryCatalogueContent {
 }
 
 const WEIGHT_MANAGEMENT_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Weight Management & Metabolic",
+  pageTitle: "Metabolic Research",
   introParagraphs: [
-    "The field of metabolic research has evolved rapidly in recent years, driven by growing scientific interest in the biological mechanisms that regulate appetite, energy balance, glucose metabolism and body composition. This has led to the development of several investigational peptides targeting complementary metabolic pathways, making this one of the most active areas of peptide research today.",
-    "Our portfolio includes a range of research peptides currently being investigated for their potential roles in metabolic signalling, appetite regulation, fat metabolism and energy homeostasis. Together, they provide researchers, clinics and commercial partners with access to a comprehensive suite of products supporting a broad spectrum of metabolic research applications."
+    "Metabolic research examines how cells process glucose and fats, regulate energy use and respond to changes in nutrient availability. Areas of study include the pathways that regulate appetite, the signals that coordinate metabolism and the role of mitochondria in energy production.",
+    "Our portfolio includes peptides and related compounds studied in metabolic signalling, lipid metabolism and energy balance."
   ],
   peptides: [
     {
-      name: "Tirzepatide",
-      featured: true,
-      description:
-        "Tirzepatide is a dual GIP and GLP-1 receptor agonist that has become one of the most widely recognised peptides in metabolic research. It is being investigated for its role in glucose regulation, appetite signalling and body composition, making it a key molecule of interest within modern metabolic research.",
-      researchAreas: [
-        "Appetite Regulation",
-        "Glucose Metabolism",
-        "Metabolic Research",
-        "Body Composition"
-      ],
-      scientificContext: "Dual incretin mimetic acting as an agonist at both the glucose-dependent insulinotropic polypeptide (GIP) receptor and the glucagon-like peptide-1 (GLP-1) receptor.",
-      puritySpec: "≥99.2% HPLC Purity (Lyophilized Acetate Salt)"
-    },
-    {
-      name: "Retatrutide",
-      featured: true,
-      description:
-        "Retatrutide is a next-generation investigational peptide that targets GLP-1, GIP and glucagon receptors simultaneously. Its multi-receptor mechanism has generated significant interest in research exploring metabolic regulation, energy expenditure and body composition.",
-      researchAreas: [
-        "Multi-Receptor Metabolic Research",
-        "Energy Balance",
-        "Appetite Regulation",
-        "Body Composition"
-      ],
-      scientificContext: "Triple co-agonist targeting the GLP-1, GIP, and glucagon receptors to explore synergistic mechanisms on thermogenesis and energy expenditure.",
-      puritySpec: "≥99.4% HPLC Purity (Lyophilized Powder)"
-    },
-    {
-      name: "Semaglutide",
-      featured: true,
-      description:
-        "Semaglutide is a GLP-1 receptor agonist that has become a cornerstone molecule within metabolic research. Ongoing studies continue to investigate its role in appetite regulation, glucose metabolism and body composition, making it one of the most established peptides in this category.",
-      researchAreas: [
-        "GLP-1 Research",
-        "Appetite Regulation",
-        "Glucose Metabolism",
-        "Metabolic Health"
-      ],
-      scientificContext: "Synthetic GLP-1 receptor agonist bearing a C-18 fatty diacid chain for albumin binding and extended pharmacokinetic stability in laboratory assays.",
-      puritySpec: "≥99.5% HPLC Purity (Reference Standard)"
-    },
-    {
       name: "Cagrilintide",
       description:
-        "Cagrilintide is an investigational amylin analogue currently being researched for its role in appetite regulation and metabolic signalling. Its complementary mechanism of action has made it an area of growing interest within metabolic and body composition research.",
+        "Cagrilintide is an investigational amylin analogue studied in appetite regulation and metabolic signalling.",
       researchAreas: [
         "Amylin Research",
         "Appetite Regulation",
@@ -105,20 +63,9 @@ const WEIGHT_MANAGEMENT_CONTENT: CategoryCatalogueContent = {
       ]
     },
     {
-      name: "Cagrilintide + Semaglutide",
-      description:
-        "This investigational combination brings together amylin and GLP-1 pathway research into a single formulation. Researchers continue to explore the complementary effects of these two mechanisms in studies focused on appetite regulation, metabolic function and body composition.",
-      researchAreas: [
-        "Combination Therapy Research",
-        "Appetite Regulation",
-        "GLP-1 Research",
-        "Metabolic Health"
-      ]
-    },
-    {
       name: "AOD9604",
       description:
-        "AOD9604 is a synthetic peptide derived from the C-terminal region of human growth hormone. It is being investigated for its potential role in lipid metabolism, energy balance and body composition research, attracting continued interest within metabolic science.",
+        "AOD9604 is a synthetic peptide derived from the C-terminal region of human growth hormone. Research areas include lipid metabolism and energy balance.",
       researchAreas: [
         "Fat Metabolism",
         "Energy Homeostasis",
@@ -129,7 +76,7 @@ const WEIGHT_MANAGEMENT_CONTENT: CategoryCatalogueContent = {
     {
       name: "Adipotide",
       description:
-        "Adipotide is an investigational peptide that has been studied for its interaction with adipose tissue and metabolic pathways. It continues to be explored in preclinical research examining body composition and metabolic regulation.",
+        "Adipotide is an investigational peptide studied in preclinical research into adipose tissue and metabolic regulation.",
       researchAreas: [
         "Adipose Tissue Research",
         "Metabolic Biology",
@@ -140,7 +87,7 @@ const WEIGHT_MANAGEMENT_CONTENT: CategoryCatalogueContent = {
     {
       name: "L-Carnitine",
       description:
-        "L-Carnitine is a naturally occurring compound involved in cellular energy production through the transport of fatty acids into mitochondria. It is widely utilised in metabolic, performance and nutritional research focused on energy metabolism and exercise physiology.",
+        "L-Carnitine is a naturally occurring compound involved in the transport of fatty acids into mitochondria. Research areas include energy metabolism and exercise physiology.",
       researchAreas: [
         "Cellular Energy",
         "Fatty Acid Metabolism",
@@ -163,17 +110,17 @@ const WEIGHT_MANAGEMENT_CONTENT: CategoryCatalogueContent = {
 };
 
 const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Recovery & Regeneration",
+  pageTitle: "Tissue Repair & Regeneration",
   introParagraphs: [
-    "The field of regenerative research focuses on understanding the biological processes involved in tissue repair, wound healing, inflammation and cellular regeneration. Peptides in this category are being investigated for their potential roles in supporting these complex biological pathways and continue to attract significant scientific interest across regenerative medicine, sports science and translational research.",
-    "Our regenerative portfolio brings together well-established investigational peptides and innovative combination formulations that are widely studied for tissue repair, recovery biology and cellular resilience. Together they provide clinics, researchers and commercial partners with a comprehensive selection of products supporting a broad range of regenerative research applications."
+    "Research into tissue repair examines how cells respond to injury, migrate, interact with the extracellular matrix and participate in tissue remodelling. Areas of investigation include inflammatory signalling, angiogenesis, epithelial biology and connective tissue.",
+    "Our portfolio brings together individual peptides and combination formulations relevant to these areas. The descriptions below identify the compounds in each formulation and the biological processes studied in relation to their components."
   ],
   peptides: [
     {
       name: "BPC-157",
       featured: true,
       description:
-        "BPC-157 is one of the most recognised peptides in regenerative research and has been widely investigated for its potential involvement in tissue repair, angiogenesis and cellular recovery. Its broad research profile has made it a cornerstone molecule for organisations exploring musculoskeletal healing, gastrointestinal biology and regenerative pathways.",
+        "BPC-157 is an investigational peptide studied in experimental models of tissue repair, angiogenesis and gastrointestinal biology. Research includes its relationship with cell signalling and connective tissue responses.",
       researchAreas: [
         "Tissue Repair",
         "Tendon & Ligament Research",
@@ -187,7 +134,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
       name: "TB-500 Acetate",
       featured: true,
       description:
-        "TB-500 is a synthetic peptide investigated for its role in cell migration, tissue remodelling and recovery processes. Researchers continue to study its potential contribution to wound healing, musculoskeletal repair and the biological mechanisms involved in tissue regeneration.",
+        "TB-500 is a synthetic peptide investigated in cell migration, tissue remodelling and the biological processes involved in tissue regeneration.",
       researchAreas: [
         "Tissue Regeneration",
         "Recovery Biology",
@@ -201,7 +148,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
       name: "BPC-157 + TB-500",
       featured: true,
       description:
-        "This combination brings together two complementary regenerative peptides that are frequently researched alongside one another to better understand tissue repair and recovery. It has become a popular formulation for laboratories exploring synergistic approaches to regenerative biology.",
+        "This formulation contains BPC-157 and TB-500. Research into the individual components includes cell migration, connective tissue biology and tissue remodelling.",
       researchAreas: [
         "Combination Research",
         "Tissue Repair",
@@ -215,7 +162,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
       name: "GLOW (GHK-Cu + BPC-157 + TB-500)",
       featured: true,
       description:
-        "GLOW combines regenerative peptides with the copper peptide GHK-Cu in a formulation designed for advanced regenerative research. It is being investigated for applications involving tissue repair, collagen biology, skin health and cellular regeneration.",
+        "GLOW contains GHK-Cu, BPC-157 and TB-500. The individual components are studied in copper peptide biology, collagen biology and cell migration.",
       researchAreas: [
         "Skin Regeneration",
         "Tissue Repair",
@@ -228,7 +175,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
     {
       name: "KLOW (BPC-157 + TB-500 + GHK-Cu + KPV)",
       description:
-        "KLOW is a multi-peptide formulation that combines regenerative and anti-inflammatory research pathways within a single product. It is being explored for studies involving tissue repair, inflammatory signalling, skin regeneration and overall recovery biology.",
+        "KLOW contains BPC-157, TB-500, GHK-Cu and KPV. Research into the individual components includes inflammatory signalling, epithelial biology, collagen biology and tissue remodelling.",
       researchAreas: [
         "Regenerative Biology",
         "Inflammation Research",
@@ -239,7 +186,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
     {
       name: "KPV",
       description:
-        "KPV is an investigational peptide that has attracted attention for its potential role in inflammatory signalling and immune modulation. Ongoing research is exploring its interaction with epithelial biology, barrier function and pathways associated with tissue recovery.",
+        "KPV is an investigational peptide studied in inflammatory signalling, epithelial biology and barrier function.",
       researchAreas: [
         "Inflammation Biology",
         "Immune Signalling",
@@ -250,7 +197,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
     {
       name: "LL-37",
       description:
-        "LL-37 is a naturally occurring antimicrobial peptide that plays an important role in innate immune defence. It is being investigated for its involvement in host defence mechanisms, wound healing and tissue repair, making it a valuable molecule in regenerative research.",
+        "LL-37 is a naturally occurring antimicrobial peptide involved in innate immune defence. Research areas include host defence, epithelial responses and tissue biology.",
       researchAreas: [
         "Innate Immunity",
         "Wound Healing",
@@ -261,7 +208,7 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
     {
       name: "ARA-290",
       description:
-        "ARA-290 is an investigational peptide studied for its interaction with tissue-protective and inflammatory pathways. It continues to generate interest in research examining nerve health, tissue resilience and the biological processes involved in cellular recovery.",
+        "ARA-290 is an investigational peptide studied in tissue responses to cellular stress and inflammatory signalling.",
       researchAreas: [
         "Inflammatory Research",
         "Tissue Protection",
@@ -273,17 +220,17 @@ const RECOVERY_REGENERATION_CONTENT: CategoryCatalogueContent = {
 };
 
 const LONGEVITY_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Longevity & Cellular Health",
+  pageTitle: "Ageing & Cellular Biology",
   introParagraphs: [
-    "The science of healthy ageing has become one of the fastest-growing areas of biomedical research. Investigational peptides and related molecules in this category are being studied for their potential roles in cellular resilience, mitochondrial function, oxidative stress, DNA integrity and the biological pathways associated with ageing.",
-    "Our Longevity & Cellular Health portfolio brings together a carefully selected range of compounds that are widely researched by longevity clinics, functional medicine practitioners and research organisations. These products support investigations into cellular optimisation, healthy ageing and overall biological performance."
+    "Research into ageing examines changes in cell function over time. Areas of investigation include cellular senescence, mitochondrial function, oxidative stress, DNA maintenance and the signalling pathways involved in how cells respond to stress.",
+    "Our portfolio brings together peptides and related molecules studied across these fields. It includes compounds associated with telomere biology, cellular energy metabolism and interactions between proteins in senescent cells."
   ],
   peptides: [
     {
       name: "Epithalon",
       featured: true,
       description:
-        "Epithalon is one of the best-known investigational peptides in longevity research and has attracted considerable interest for its potential role in cellular ageing and telomere biology. It continues to be studied for its interaction with pathways associated with healthy ageing, cellular maintenance and long-term biological resilience.",
+        "Epithalon is an investigational peptide studied in cellular ageing and telomere biology. Research examines its relationship with cellular maintenance and age-related changes in cell function.",
       researchAreas: [
         "Healthy Ageing",
         "Telomere Biology",
@@ -297,7 +244,7 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
       name: "FOXO4-DRI",
       featured: true,
       description:
-        "FOXO4-DRI is a modified investigational peptide designed for research into senescent cell biology and mechanisms associated with ageing. It has become an important molecule within longevity research exploring cellular rejuvenation and tissue health.",
+        "FOXO4-DRI is a modified peptide used in research into cellular senescence. It is studied in connection with interactions between FOXO4 and p53 in senescent cells.",
       researchAreas: [
         "Senolytic Research",
         "Cellular Rejuvenation",
@@ -325,7 +272,7 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
       name: "SS-31",
       featured: true,
       description:
-        "SS-31 is a mitochondria-targeting investigational peptide that has generated growing interest for its potential role in supporting mitochondrial integrity and cellular energy production. Ongoing research continues to explore its relevance across ageing and metabolic biology.",
+        "SS-31 is a mitochondria-targeting peptide studied in mitochondrial membrane biology, cellular energy production and oxidative stress.",
       researchAreas: [
         "Mitochondrial Biology",
         "Cellular Energy",
@@ -338,7 +285,7 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
     {
       name: "FOXO4",
       description:
-        "FOXO4 is an investigational peptide associated with research into cellular senescence and age-related biological processes. Scientists continue to explore its role in understanding how senescent cells influence tissue function and healthy ageing.",
+        "FOXO4 is associated with research into cellular senescence and age-related changes in cell function. Contact us for the molecular identity and specification of the material offered.",
       researchAreas: [
         "Cellular Senescence",
         "Healthy Ageing",
@@ -349,7 +296,7 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
     {
       name: "Thymalin",
       description:
-        "Thymalin is an investigational peptide derived from thymic peptides and is being studied for its interaction with immune regulation and healthy ageing. Researchers continue to explore its potential contribution to cellular homeostasis and age-related biological processes.",
+        "Thymalin is a thymic peptide preparation studied in immune regulation and age-related biological processes.",
       researchAreas: [
         "Immune Biology",
         "Cellular Homeostasis",
@@ -360,7 +307,7 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
     {
       name: "Glutathione",
       description:
-        "Glutathione is one of the body's most important endogenous antioxidants and plays a central role in protecting cells from oxidative stress. It is widely researched for its involvement in detoxification pathways, cellular defence mechanisms and healthy ageing.",
+        "Glutathione is an endogenous antioxidant studied in cellular redox balance, oxidative stress and cellular defence mechanisms.",
       researchAreas: [
         "Antioxidant Research",
         "Oxidative Stress",
@@ -372,17 +319,17 @@ const LONGEVITY_CONTENT: CategoryCatalogueContent = {
 };
 
 const AESTHETICS_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Aesthetics, Skin & Hair",
+  pageTitle: "Skin & Hair Biology",
   introParagraphs: [
-    "The fields of aesthetic medicine and dermatological research continue to evolve as scientists investigate peptides that influence skin quality, hair biology, pigmentation and connective tissue health. These investigational compounds are being explored for their interactions with collagen production, tissue regeneration, pigmentation pathways and other mechanisms associated with healthy skin and hair.",
-    "Our Aesthetics, Skin & Hair portfolio brings together a carefully selected range of peptides that are widely researched by aesthetic clinics, wellness centres and regenerative medicine practitioners. Together they support investigations into skin rejuvenation, cosmetic science and hair restoration while complementing broader longevity and regenerative research."
+    "Skin and hair research examines the interactions between cells, connective tissue, pigment production and hair follicles. Peptides are studied in this field for their molecular structures and their interactions with processes such as collagen synthesis and cellular signalling.",
+    "Our portfolio includes copper-binding peptides and other compounds investigated in dermal biology, pigmentation and hair follicle models."
   ],
   peptides: [
     {
       name: "GHK-Cu",
       featured: true,
       description:
-        "GHK-Cu is the most extensively researched copper peptide in regenerative and aesthetic science. It is widely investigated for its potential role in collagen production, skin rejuvenation, wound healing and hair follicle biology, making it a cornerstone molecule within aesthetic research.",
+        "GHK-Cu is a copper-binding peptide studied in collagen biology, tissue remodelling and hair follicle biology. Research includes its interactions with the extracellular matrix.",
       researchAreas: [
         "Skin Regeneration",
         "Collagen Biology",
@@ -396,7 +343,7 @@ const AESTHETICS_CONTENT: CategoryCatalogueContent = {
       name: "AHK-Cu",
       featured: true,
       description:
-        "AHK-Cu is a copper peptide that has attracted growing interest for its interaction with hair follicle biology and skin health. Ongoing research continues to explore its potential role in supporting hair growth pathways and maintaining healthy skin structure.",
+        "AHK-Cu is a copper-binding peptide investigated in dermal cell and hair follicle models. Research examines cellular signalling in these tissues.",
       researchAreas: [
         "Hair Biology",
         "Skin Health",
@@ -410,7 +357,7 @@ const AESTHETICS_CONTENT: CategoryCatalogueContent = {
       name: "Snap-8",
       featured: true,
       description:
-        "Snap-8 is an investigational peptide studied within cosmetic science for its interaction with facial expression pathways. It is widely researched as part of advanced skincare formulations focused on improving the appearance of expression lines and supporting non-invasive aesthetic applications.",
+        "Snap-8 is a synthetic peptide studied in laboratory models of protein interactions involved in vesicle release. Its structure is related to a region of the SNAP-25 protein.",
       researchAreas: [
         "Cosmetic Science",
         "Skin Appearance",
@@ -423,7 +370,7 @@ const AESTHETICS_CONTENT: CategoryCatalogueContent = {
     {
       name: "Melanotan I",
       description:
-        "Melanotan I is a synthetic peptide investigated for its interaction with melanocortin receptors and pigmentation biology. It continues to be researched for applications involving skin pigmentation and photoprotection.",
+        "Melanotan I is a synthetic peptide studied for its interactions with melanocortin receptors. Areas of investigation include receptor signalling and the biology of pigmentation.",
       researchAreas: [
         "Pigmentation Research",
         "Melanocortin Biology",
@@ -434,40 +381,29 @@ const AESTHETICS_CONTENT: CategoryCatalogueContent = {
     {
       name: "Melanotan II",
       description:
-        "Melanotan II is a melanocortin analogue that has generated broad scientific interest across pigmentation and hormonal research. It is commonly investigated for its interaction with melanogenesis while also being explored in studies involving additional melanocortin-mediated pathways.",
+        "Melanotan II is a melanocortin analogue studied in receptor signalling and melanogenesis.",
       researchAreas: [
         "Pigmentation Research",
         "Melanogenesis",
         "Melanocortin Biology",
         "Dermatology"
       ]
-    },
-    {
-      name: "Lemon Bottle",
-      description:
-        "Lemon Bottle is a formulation researched within the aesthetic medicine sector for body contouring and cosmetic applications. It continues to attract interest among aesthetic practitioners exploring non-surgical approaches to body composition and appearance.",
-      researchAreas: [
-        "Aesthetic Medicine",
-        "Body Contouring",
-        "Cosmetic Research",
-        "Wellness Clinics"
-      ]
     }
   ]
 };
 
 const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Growth Hormone & Performance",
+  pageTitle: "Growth Hormone & Muscle Physiology",
   introParagraphs: [
-    "The Growth Hormone & Performance category encompasses investigational peptides that are widely studied for their interactions with growth hormone secretion, muscle physiology, recovery, body composition and physical performance. These compounds continue to play an important role in scientific research exploring endocrine signalling, exercise physiology and healthy body composition.",
-    "Our portfolio includes many of the most recognised growth hormone secretagogues and related research peptides available today. Together they provide researchers, longevity clinics and performance-focused organisations with a comprehensive selection of products supporting investigations into growth hormone biology, recovery and human performance."
+    "Growth hormone research examines the signals that regulate hormone secretion and the relationship between endocrine pathways, cellular growth and muscle physiology. Researchers investigate these mechanisms using compounds with differing receptor profiles and molecular structures.",
+    "Our portfolio includes growth hormone-releasing hormone analogues, growth hormone secretagogues and compounds studied in growth-factor biology."
   ],
   peptides: [
     {
       name: "CJC-1295 with DAC",
       featured: true,
       description:
-        "CJC-1295 with DAC is a long-acting growth hormone releasing hormone (GHRH) analogue that is widely researched for its prolonged stimulation of endogenous growth hormone pathways. Its extended duration of action has made it one of the most established investigational peptides within growth hormone research.",
+        "CJC-1295 with DAC is a growth hormone-releasing hormone analogue studied in endocrine signalling. Its molecular structure distinguishes it from related analogues without DAC.",
       researchAreas: [
         "Growth Hormone Research",
         "Endocrine Biology",
@@ -481,7 +417,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
       name: "CJC-1295 + Ipamorelin",
       featured: true,
       description:
-        "This combination pairs a GHRH analogue with a selective growth hormone secretagogue to investigate complementary mechanisms involved in endogenous growth hormone release. It is one of the most widely researched peptide combinations within performance and recovery science.",
+        "This formulation combines a growth hormone-releasing hormone analogue with a growth hormone secretagogue. The components are studied for their interactions with two distinct receptor pathways involved in growth hormone secretion.",
       researchAreas: [
         "Combination Therapy Research",
         "Growth Hormone Biology",
@@ -495,7 +431,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
       name: "Ipamorelin",
       featured: true,
       description:
-        "Ipamorelin is a selective growth hormone secretagogue recognised for its targeted interaction with ghrelin receptors. It remains an important investigational peptide for studies involving growth hormone physiology, recovery and body composition.",
+        "Ipamorelin is a synthetic peptide studied for its interaction with the ghrelin receptor. Research areas include receptor selectivity and growth hormone secretion.",
       researchAreas: [
         "Growth Hormone Secretion",
         "Ghrelin Biology",
@@ -509,7 +445,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
       name: "IGF-1 LR3",
       featured: true,
       description:
-        "IGF-1 LR3 is a long-acting analogue of insulin-like growth factor-1 that is extensively investigated for its role in cellular growth, muscle biology and recovery. It has become a key molecule within performance and regenerative research.",
+        "IGF-1 LR3 is an analogue of insulin-like growth factor 1. It is studied in growth-factor signalling, cellular growth and muscle biology.",
       researchAreas: [
         "Muscle Biology",
         "Cellular Growth",
@@ -522,7 +458,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "CJC-1295 (Without DAC)",
       description:
-        "CJC-1295 without DAC is a shorter-acting GHRH analogue investigated for its interaction with the body's natural pulsatile growth hormone release. Researchers continue to study its application across endocrine physiology, recovery and performance biology.",
+        "A growth hormone-releasing hormone analogue studied in endocrine physiology and growth hormone signalling. Contact us for the molecular specification of the material offered.",
       researchAreas: [
         "Growth Hormone Physiology",
         "Recovery",
@@ -533,7 +469,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "GHRP-2",
       description:
-        "GHRP-2 is a synthetic growth hormone releasing peptide extensively studied for its ability to stimulate endogenous growth hormone secretion. It continues to be investigated across endocrine research, exercise physiology and metabolic science.",
+        "GHRP-2 is a synthetic growth hormone-releasing peptide studied in endocrine signalling and growth hormone secretion.",
       researchAreas: [
         "Growth Hormone Research",
         "Exercise Physiology",
@@ -544,7 +480,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "GHRP-6",
       description:
-        "GHRP-6 is another well-established growth hormone secretagogue that has attracted interest for its interaction with appetite and growth hormone pathways. It is widely researched within studies involving recovery, muscle biology and metabolic regulation.",
+        "GHRP-6 is a growth hormone secretagogue studied in ghrelin receptor signalling, appetite regulation and endocrine physiology.",
       researchAreas: [
         "Growth Hormone Biology",
         "Appetite Research",
@@ -555,7 +491,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "Hexarelin",
       description:
-        "Hexarelin is a potent investigational growth hormone secretagogue that continues to be explored for its effects on endocrine signalling and tissue physiology. It remains of interest within performance research and studies of anabolic biology.",
+        "Hexarelin is an investigational growth hormone secretagogue studied in endocrine signalling and tissue physiology.",
       researchAreas: [
         "Growth Hormone Research",
         "Endocrine Signalling",
@@ -566,7 +502,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "MGF",
       description:
-        "Mechano Growth Factor (MGF) is an IGF-1 splice variant that is being investigated for its role in muscle adaptation and tissue repair following mechanical stress. It continues to generate significant interest within exercise physiology and regenerative science.",
+        "Mechano growth factor is associated with an IGF-1 splice variant studied in muscle adaptation and responses to mechanical stress.",
       researchAreas: [
         "Muscle Recovery",
         "Exercise Physiology",
@@ -577,7 +513,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "PEG-MGF",
       description:
-        "PEG-MGF is a pegylated form of Mechano Growth Factor developed to extend biological activity for research applications. It is widely investigated for muscle regeneration, recovery biology and cellular adaptation.",
+        "PEG-MGF is a pegylated form of mechano growth factor studied in muscle biology and cellular adaptation.",
       researchAreas: [
         "Muscle Regeneration",
         "Recovery Biology",
@@ -588,7 +524,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "Tesamorelin",
       description:
-        "Tesamorelin is a GHRH analogue widely studied for its interaction with growth hormone pathways and metabolic regulation. It continues to be researched within body composition, endocrine function and healthy ageing.",
+        "Tesamorelin is a growth hormone-releasing hormone analogue studied in growth hormone signalling and metabolic regulation.",
       researchAreas: [
         "Growth Hormone Biology",
         "Metabolic Research",
@@ -599,7 +535,7 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
     {
       name: "Sermorelin",
       description:
-        "Sermorelin is a synthetic GHRH analogue investigated for its ability to stimulate endogenous growth hormone production. Its well-characterised mechanism has made it a longstanding molecule of interest in endocrine and longevity research.",
+        "Sermorelin is a synthetic growth hormone-releasing hormone analogue studied in pituitary function and endocrine signalling.",
       researchAreas: [
         "Growth Hormone Physiology",
         "Healthy Ageing",
@@ -611,17 +547,17 @@ const GROWTH_HORMONE_CONTENT: CategoryCatalogueContent = {
 };
 
 const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Hormonal & Sexual Health",
+  pageTitle: "Endocrine & Reproductive Biology",
   introParagraphs: [
-    "The endocrine system regulates many of the body's most important physiological processes, including reproductive health, hormone signalling, sexual function and fertility. Peptides in this category are widely investigated for their interactions with these complex hormonal pathways and continue to generate significant interest across endocrinology, reproductive medicine and longevity research.",
-    "Our Hormonal & Sexual Health portfolio includes a diverse range of investigational peptides that support research into reproductive biology, hormone regulation, sexual wellness and endocrine function. Together they provide researchers and healthcare organisations with access to innovative compounds across this rapidly evolving field."
+    "The endocrine system regulates physiological processes through interactions between hormones, receptors and target tissues. Reproductive biology research examines these interactions across the hypothalamus, pituitary and reproductive organs.",
+    "Our portfolio includes peptides and related compounds studied in hormone signalling, reproductive physiology and neuroendocrinology."
   ],
   peptides: [
     {
       name: "Kisspeptin",
       featured: true,
       description:
-        "Kisspeptin is a naturally occurring peptide that plays a central role in regulating the hypothalamic-pituitary-gonadal axis. It is widely researched for its involvement in reproductive biology, fertility and hormone signalling, making it one of the most important molecules in modern endocrine research.",
+        "Kisspeptin is a naturally occurring peptide involved in the regulation of the hypothalamic-pituitary-gonadal axis. Research areas include reproductive biology and hormone signalling.",
       researchAreas: [
         "Reproductive Biology",
         "Fertility Research",
@@ -635,7 +571,7 @@ const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
       name: "PT-141 (Bremelanotide)",
       featured: true,
       description:
-        "PT-141 is an investigational melanocortin peptide researched for its interaction with pathways involved in sexual health and desire. Its unique mechanism has distinguished it from traditional hormonal approaches, generating considerable interest within sexual wellness research.",
+        "PT-141 is a melanocortin receptor agonist studied in neuroendocrine signalling. Research examines interactions between melanocortin receptors and central nervous system pathways.",
       researchAreas: [
         "Sexual Health",
         "Melanocortin Biology",
@@ -649,7 +585,7 @@ const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
       name: "Oxytocin",
       featured: true,
       description:
-        "Oxytocin is a naturally occurring peptide hormone that plays an important role in social behaviour, bonding and reproductive physiology. Ongoing research continues to explore its broad relevance across reproductive health, emotional wellbeing and neuroendocrine function.",
+        "Oxytocin is a naturally occurring peptide hormone involved in reproductive physiology and social behaviour. It is studied in oxytocin receptor signalling and neuroendocrine research.",
       researchAreas: [
         "Social Behaviour",
         "Reproductive Biology",
@@ -662,7 +598,7 @@ const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
     {
       name: "Gonadorelin",
       description:
-        "Gonadorelin is a synthetic form of gonadotropin-releasing hormone (GnRH) that has long been studied for its role in reproductive endocrinology. It continues to be investigated for applications involving fertility, hormone regulation and pituitary function.",
+        "Gonadorelin is a synthetic form of gonadotropin-releasing hormone. It is studied in reproductive endocrinology, pituitary function and hormone regulation.",
       researchAreas: [
         "GnRH Research",
         "Fertility",
@@ -673,7 +609,7 @@ const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
     {
       name: "Vitamin B-12",
       description:
-        "Vitamin B-12 is an essential nutrient involved in energy metabolism, neurological health and red blood cell production. It is frequently incorporated into wellness protocols and continues to be researched alongside peptide-based therapies supporting overall metabolic and physiological health.",
+        "Vitamin B-12 is an essential nutrient involved in energy metabolism, neurological function and red blood cell production. It is included here as a related research compound.",
       researchAreas: [
         "Energy Metabolism",
         "Wellness",
@@ -685,17 +621,17 @@ const HORMONAL_HEALTH_CONTENT: CategoryCatalogueContent = {
 };
 
 const COGNITIVE_HEALTH_CONTENT: CategoryCatalogueContent = {
-  pageTitle: "Cognitive Health & Neurobiology",
+  pageTitle: "Cognition & Neurobiology",
   introParagraphs: [
-    "The field of cognitive and neurological research continues to expand as scientists investigate peptides involved in learning, memory, neuroprotection, sleep regulation and overall brain function. These investigational compounds are being explored for their interactions with complex neurological pathways and their potential roles in supporting cognitive performance and nervous system health.",
-    "Our Cognitive Health & Neurobiology portfolio includes a carefully selected range of research peptides that are widely studied by neuroscience researchers, longevity practitioners and functional medicine clinics. Together they provide access to innovative compounds supporting investigations into cognitive resilience, neurological function and brain health."
+    "Neurobiology research examines the pathways involved in learning, memory, neurotransmission and sleep regulation. Peptides provide one way to investigate how signalling molecules interact with receptors and other components of the nervous system.",
+    "Our portfolio includes compounds studied in neuronal signalling, neuroendocrine function and the biology of sleep."
   ],
   peptides: [
     {
       name: "Semax",
       featured: true,
       description:
-        "Semax is one of the most widely recognised nootropic peptides and has generated significant interest for its interaction with cognitive and neurological pathways. It continues to be researched for learning, memory, neuroprotection and overall cognitive performance.",
+        "Semax is a synthetic peptide studied in neuronal signalling. Areas of investigation include learning, memory and the biological processes associated with neuronal responses.",
       researchAreas: [
         "Cognitive Research",
         "Learning & Memory",
@@ -709,7 +645,7 @@ const COGNITIVE_HEALTH_CONTENT: CategoryCatalogueContent = {
       name: "Selank",
       featured: true,
       description:
-        "Selank is an investigational peptide studied for its interaction with neurotransmitter systems involved in mood, cognition and neurological function. Researchers continue to explore its potential role in supporting cognitive resilience and emotional regulation.",
+        "Selank is an investigational peptide studied for its interactions with neurotransmitter systems. Research examines signalling pathways involved in cognition and behaviour.",
       researchAreas: [
         "Neurotransmitter Research",
         "Cognitive Function",
@@ -722,7 +658,7 @@ const COGNITIVE_HEALTH_CONTENT: CategoryCatalogueContent = {
     {
       name: "DSIP",
       description:
-        "Delta Sleep-Inducing Peptide (DSIP) is an investigational peptide that has long been studied for its relationship with sleep regulation and neuroendocrine function. It remains an important molecule in research examining restorative sleep and neurological physiology.",
+        "Delta sleep-inducing peptide, usually abbreviated to DSIP, is an investigational peptide studied in sleep regulation and neuroendocrine physiology.",
       researchAreas: [
         "Sleep Research",
         "Neuroendocrinology",
@@ -733,7 +669,7 @@ const COGNITIVE_HEALTH_CONTENT: CategoryCatalogueContent = {
     {
       name: "VIP",
       description:
-        "Vasoactive Intestinal Peptide (VIP) is a naturally occurring neuropeptide involved in numerous physiological signalling pathways. Ongoing research explores its interaction with neurological, immune and respiratory systems, highlighting its broad scientific relevance.",
+        "Vasoactive intestinal peptide is a naturally occurring neuropeptide involved in physiological signalling. It is studied across neurological, immune and respiratory biology.",
       researchAreas: [
         "Neuropeptide Biology",
         "Immune Signalling",
@@ -747,15 +683,15 @@ const COGNITIVE_HEALTH_CONTENT: CategoryCatalogueContent = {
 const RESEARCH_SUPPORT_CONTENT: CategoryCatalogueContent = {
   pageTitle: "Research Support",
   introParagraphs: [
-    "High-precision peptide research requires analytical-grade solvents, standardized reconstitution media, low-protein-binding consumables, and sterile filtration accessories to preserve peptide stability and ensure reproducibility across in-vitro and chromatographic workflows.",
-    "Our Research Support portfolio provides researchers, laboratories, and institutions with essential reconstitution solvents, isotonic diluents, and precision labware designed to maintain compound integrity and prevent surface adsorption."
+    "Laboratory work with peptides can involve solvents, diluents, low-binding consumables and filtration materials. The choice of material depends on the compound, the analytical method and the requirements of the laboratory.",
+    "Our Research Support portfolio includes materials for sample preparation, dilution, aliquoting and filtration. If your work requires a particular grade, sterility specification or endotoxin limit, please confirm the specification and available documentation for the product before ordering."
   ],
   peptides: [
     {
-      name: "Bacteriostatic Water (0.9% Benzyl Alcohol)",
+      name: "Water with Benzyl Alcohol (0.9%)",
       featured: true,
       description:
-        "USP-grade non-pyrogenic sterile water containing 0.9% (9 mg/mL) benzyl alcohol preservative to inhibit microbial replication in multi-dose peptide research vials.",
+        "Water containing 0.9% benzyl alcohol for laboratory use. Contact us for the product specification and available batch documentation.",
       researchAreas: [
         "Peptide Reconstitution",
         "Multi-Dose Preservation",
@@ -766,10 +702,10 @@ const RESEARCH_SUPPORT_CONTENT: CategoryCatalogueContent = {
       puritySpec: "USP / EP Analytic Solvent Grade"
     },
     {
-      name: "Sterile Reconstitution Saline (0.9% NaCl)",
+      name: "Sodium Chloride Solution (0.9%)",
       featured: true,
       description:
-        "Isotonic non-pyrogenic physiological saline solution formulated to maintain osmotic balance for sensitive cell-culture assays and in-vitro receptor binding protocols.",
+        "A 0.9% sodium chloride solution for laboratory use. Confirm any assay-specific requirements against the specification for the batch offered.",
       researchAreas: [
         "Osmolarity Reconstitution",
         "Cell Culture Assays",
@@ -780,9 +716,9 @@ const RESEARCH_SUPPORT_CONTENT: CategoryCatalogueContent = {
       puritySpec: "Endotoxin <0.02 EU/mL"
     },
     {
-      name: "Sterile Acetic Acid Solution (0.6% v/v)",
+      name: "Acetic Acid Solution (0.6% v/v)",
       description:
-        "Sterile sub-molar acetic acid reagent formulated to protonate basic amino acid residues and solubilize hydrophobic or basic peptide sequences without chemical degradation.",
+        "A dilute acetic acid solution for laboratory sample preparation. Suitability depends on the compound and the analytical method.",
       researchAreas: [
         "Hydrophobic Solubilization",
         "Basic Peptide Dissolution",
@@ -793,7 +729,7 @@ const RESEARCH_SUPPORT_CONTENT: CategoryCatalogueContent = {
     {
       name: "Low-Binding Microcentrifuge Filter Tubes",
       description:
-        "Surface-passivated ultra-low retention polypropylene microtubes engineered to reduce non-specific peptide adhesion by >95% for serial dilutions and aliquoting.",
+        "Low-binding polypropylene tubes for laboratory sample handling, serial dilution and aliquoting.",
       researchAreas: [
         "Adsorption Elimination",
         "Stock Aliquoting",
@@ -802,9 +738,9 @@ const RESEARCH_SUPPORT_CONTENT: CategoryCatalogueContent = {
       ]
     },
     {
-      name: "0.22µm PES Sterile Syringe Filters",
+      name: "0.22 µm PES Syringe Filters",
       description:
-        "Hydrophilic low protein-binding polyethersulfone (PES) membrane filters ensuring particulate and microbial filtration with minimal peptide sample loss (<1.5%).",
+        "Syringe filters with a 0.22 µm polyethersulfone membrane for laboratory sample filtration.",
       researchAreas: [
         "Sterile Filtration",
         "Particulate Removal",
@@ -1183,7 +1119,7 @@ export default function ResearchCategoryDetail({
               <div className="space-y-4 font-sans text-sm leading-relaxed">
                 <div>
                   <h4 className="font-mono text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1">
-                    Abstract & Research Scope
+                    Research Scope
                   </h4>
                   <p className={isDark ? "text-neutral-300" : "text-slate-700"}>
                     {selectedPeptideForOverview.description}
@@ -1194,7 +1130,7 @@ export default function ResearchCategoryDetail({
                   <div className="p-4 rounded-xl border border-emerald-500/20 bg-emerald-500/[0.04]">
                     <h4 className="font-mono text-xs uppercase tracking-wider text-emerald-400 font-semibold mb-1 flex items-center gap-1.5">
                       <Dna className="h-3.5 w-3.5" />
-                      <span>Mechanism & Receptor Profile</span>
+                      <span>Molecular Characteristics</span>
                     </h4>
                     <p className={`text-xs ${isDark ? "text-neutral-200" : "text-slate-800"}`}>
                       {selectedPeptideForOverview.scientificContext}
@@ -1204,7 +1140,7 @@ export default function ResearchCategoryDetail({
 
                 <div>
                   <h4 className="font-mono text-xs uppercase tracking-wider text-neutral-400 font-semibold mb-2">
-                    Investigated Target Areas
+                    Areas of Investigation
                   </h4>
                   <div className="flex flex-wrap gap-2">
                     {selectedPeptideForOverview.researchAreas.map((area) => (
@@ -1218,12 +1154,15 @@ export default function ResearchCategoryDetail({
                   </div>
                 </div>
 
-                {selectedPeptideForOverview.puritySpec && (
-                  <div className="flex items-center gap-2 pt-2 text-xs font-mono text-neutral-400">
-                    <ShieldCheck className="h-4 w-4 text-emerald-400" />
-                    <span>Purity Standard: {selectedPeptideForOverview.puritySpec}</span>
-                  </div>
-                )}
+                <div className="p-4 rounded-xl border border-white/10 bg-white/[0.03]">
+                  <h4 className="font-mono text-xs uppercase tracking-wider text-neutral-400 font-semibold mb-1 flex items-center gap-1.5">
+                    <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
+                    <span>Specifications & Documentation</span>
+                  </h4>
+                  <p className={`text-xs ${isDark ? "text-neutral-300" : "text-slate-700"}`}>
+                    Contact us for the product specification and available analytical documentation for the batch offered.
+                  </p>
+                </div>
               </div>
 
               {/* Actions */}
@@ -1244,7 +1183,7 @@ export default function ResearchCategoryDetail({
                   }}
                   className="w-full sm:w-auto px-6 py-2.5 rounded-full bg-emerald-400 text-neutral-950 font-mono text-xs uppercase font-bold hover:bg-emerald-300 transition-colors shadow-md"
                 >
-                  Request a Quote for {selectedPeptideForOverview.name}
+                  Enquire About This Product
                 </button>
               </div>
             </motion.div>

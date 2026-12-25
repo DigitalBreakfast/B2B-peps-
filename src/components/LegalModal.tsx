@@ -21,54 +21,50 @@ const DISCLAIMER_SECTIONS = [
     id: "disclaimer-sec-1",
     title: "Research Use Only",
     content: [
-      "All products supplied by B2B Peps are intended strictly for legitimate laboratory research and analytical purposes.",
-      "Unless expressly stated otherwise in writing, products are not intended for human or veterinary use, human or animal consumption, clinical use, diagnostic use, therapeutic use, or use in the diagnosis, treatment, mitigation, cure or prevention of any disease, disorder or medical condition.",
-      "Products should only be purchased and handled by appropriately qualified or authorised persons and organisations for legitimate research purposes."
+      "All products offered through the B2B Peps research catalogue are supplied for legitimate laboratory research and analytical purposes.",
+      "They are not intended for human or veterinary administration, human or animal consumption, clinical use, diagnostic use, therapeutic use, or the diagnosis, treatment, mitigation, cure or prevention of disease.",
+      "Products should be purchased and handled only by appropriately qualified or authorised persons and organisations for legitimate research purposes."
     ]
   },
   {
     id: "disclaimer-sec-2",
     title: "Website Information",
     content: [
-      "Information presented on this website, including product descriptions and references to biological pathways, mechanisms, research areas, scientific studies or potential areas of investigation, is provided solely for general informational and research purposes.",
-      "Nothing contained on this website should be interpreted as medical advice, prescribing information, treatment guidance, dosage or administration guidance, or a recommendation regarding the use of any product in humans or animals.",
-      "References to scientific research do not constitute a representation or guarantee that any product is safe, effective or approved for any particular use."
+      "Information on this website, including references to biological pathways, mechanisms, scientific studies and areas of investigation, is provided for general research and product-information purposes.",
+      "It does not constitute medical advice, prescribing information, dosage or administration guidance, or a recommendation for use in humans or animals.",
+      "References to research do not establish that a product is safe, effective or approved for any particular use."
     ]
   },
   {
     id: "disclaimer-sec-3",
     title: "Regulatory Responsibility",
     content: [
-      "Laws and regulatory requirements relating to peptides, research compounds and associated products vary between countries and jurisdictions and may change over time.",
-      "Customers are solely responsible for determining whether the purchase, importation, possession, storage, handling, distribution and intended use of products supplied by B2B Peps complies with all applicable laws, regulations and requirements in the customer's jurisdiction, the jurisdiction into which the products are delivered or imported, and any other jurisdiction relevant to the customer's activities.",
-      "Customers are responsible for obtaining any licences, permits, registrations, approvals or other authorisations required for their activities.",
-      "The availability of a product through our website or sales team should not be interpreted as confirmation that the product may lawfully be purchased, imported, possessed, distributed or used in a particular jurisdiction."
+      "Laws governing peptides, research compounds and associated products vary by jurisdiction and may change over time.",
+      "Customers are responsible for determining which requirements apply to their purchase, importation, possession, storage, handling, distribution and use of a product. This includes obtaining any licences, permits or other authorisations required for their activities. B2B Peps remains responsible for the obligations that apply to its own activities.",
+      "The availability of a product through our website or sales team does not establish that it may lawfully be purchased, imported, distributed or used in a particular jurisdiction."
     ]
   },
   {
     id: "disclaimer-sec-4",
     title: "Customer Responsibility",
     content: [
-      "By purchasing products from B2B Peps, the customer represents that products will be acquired and used for lawful purposes consistent with their stated research designation.",
-      "Customers are responsible for ensuring appropriate handling, storage, research practices and compliance procedures after products have been supplied.",
-      "B2B Peps reserves the right to request additional information regarding an order and to refuse, suspend or cancel an order where we reasonably believe that a product may be purchased for an unlawful, inappropriate or non-research purpose."
+      "By purchasing products from B2B Peps, the customer confirms that the products will be acquired and used for lawful purposes consistent with their stated research designation.",
+      "Customers are responsible for appropriate handling, storage and research practices after supply. B2B Peps reserves the right to request information about an order and to refuse, suspend or cancel an order where it reasonably believes a product may be purchased for an unlawful, inappropriate or non-research purpose."
     ]
   },
   {
     id: "disclaimer-sec-5",
     title: "No Medical Relationship",
     content: [
-      "Nothing contained on this website or communicated by B2B Peps, its employees, representatives or agents establishes a doctor-patient, veterinarian-client, healthcare-provider or other clinical relationship.",
-      "Customers should not rely upon information supplied by B2B Peps when making medical or healthcare decisions."
+      "Information provided by B2B Peps, its employees, representatives or agents does not establish a doctor-patient, veterinarian-client or other clinical relationship. Customers should not rely on information supplied by B2B Peps when making healthcare decisions."
     ]
   },
   {
     id: "disclaimer-sec-6",
     title: "Product Information",
     content: [
-      "Product specifications, availability, packaging, documentation and other product information may change from time to time.",
-      "Where batch-specific documentation, certificates of analysis or independent testing information is provided, such documentation relates only to the product or batch identified within that documentation.",
-      "Customers requiring particular specifications or documentation should confirm these requirements with us before ordering."
+      "Product specifications, availability, packaging and supporting documentation may change. A certificate of analysis, test report or other batch-specific document applies only to the product or batch it identifies.",
+      "Customers requiring particular specifications, documentation or testing should confirm these requirements with us before placing an order."
     ]
   }
 ];
@@ -98,8 +94,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-3",
     title: "3. Research Use Only",
     paragraphs: [
-      "Products designated for research use are supplied strictly for laboratory research and analytical purposes and are subject to our Research Use & Legal Disclaimer.",
-      "Customers must not use, market or represent research-use products as approved medicines, treatments, diagnostic products or products intended for human or veterinary administration unless separately authorised and supplied for such purposes in accordance with applicable law."
+      "Products offered through this research catalogue are supplied solely for laboratory research and analytical purposes and are subject to the B2B Peps Research Use & Legal Disclaimer.",
+      "Customers must not administer these products to humans or animals, or market or supply them for clinical, diagnostic or therapeutic use."
     ]
   },
   {
@@ -107,8 +103,7 @@ const TERMS_SECTIONS = [
     id: "terms-sec-4",
     title: "4. Product Information",
     paragraphs: [
-      "We aim to provide accurate product descriptions, specifications and supporting information.",
-      "However, product information may be updated or amended from time to time, and images used on the website may be illustrative.",
+      "We aim to provide accurate product descriptions, specifications and supporting information. Product information may be updated or amended from time to time, and images on the website may be illustrative.",
       "Customers requiring particular specifications, documentation, testing standards, packaging or other characteristics must confirm those requirements with us before ordering."
     ]
   },
@@ -118,9 +113,8 @@ const TERMS_SECTIONS = [
     title: "5. Quotations and Orders",
     paragraphs: [
       "Quotations are subject to availability and remain valid for the period stated in the quotation.",
-      "An enquiry, quotation or pro forma invoice does not necessarily constitute acceptance of an order.",
-      "An order is considered accepted when we provide written confirmation, accept payment or otherwise confirm that the order is proceeding.",
-      "We reserve the right to refuse or cancel an order where reasonably necessary, including where there are concerns regarding product availability, payment, regulatory compliance, shipping restrictions or intended use."
+      "An enquiry, quotation or pro forma invoice does not necessarily constitute acceptance of an order. An order is considered accepted when we provide written confirmation, accept payment or otherwise confirm that the order is proceeding.",
+      "We reserve the right to refuse or cancel an order where reasonably necessary, including where there are concerns about product availability, payment, regulatory compliance, shipping restrictions or intended use."
     ]
   },
   {
@@ -129,8 +123,7 @@ const TERMS_SECTIONS = [
     title: "6. Pricing",
     paragraphs: [
       "Prices may vary according to product, quantity, destination, supply route and prevailing commercial conditions.",
-      "Unless otherwise stated, quotations do not include taxes, customs duties, import charges or other governmental charges imposed by the destination jurisdiction.",
-      "The customer is responsible for such charges unless expressly agreed otherwise in writing."
+      "Unless otherwise stated, quotations exclude taxes, customs duties, import charges and other governmental charges imposed by the destination jurisdiction. The customer is responsible for these charges unless expressly agreed otherwise in writing."
     ]
   },
   {
@@ -138,9 +131,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-7",
     title: "7. Payment",
     paragraphs: [
-      "Payment must be made according to the terms stated on the relevant quotation, invoice or commercial agreement.",
-      "Orders may be held until cleared payment has been received where prepayment is required.",
-      "Any bank, payment-provider, currency-conversion or intermediary charges are the customer's responsibility unless otherwise agreed."
+      "Payment must be made according to the terms stated in the relevant quotation, invoice or commercial agreement. Where prepayment is required, orders may be held until cleared payment has been received.",
+      "Bank, payment-provider, currency-conversion and intermediary charges are the customer's responsibility unless otherwise agreed."
     ]
   },
   {
@@ -148,10 +140,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-8",
     title: "8. Shipping and Delivery",
     paragraphs: [
-      "Delivery times are estimates unless expressly guaranteed in writing.",
-      "International shipments may be affected by customs clearance, regulatory inspection, carrier delays, local import procedures and circumstances beyond our reasonable control.",
-      "Customers are responsible for providing accurate shipping and recipient information.",
-      "Where special storage or handling conditions apply, customers are responsible for ensuring suitable arrangements are available upon delivery."
+      "Delivery times are estimates unless expressly guaranteed in writing. International shipments may be affected by customs clearance, regulatory inspection, carrier delays, local import procedures and circumstances beyond our reasonable control.",
+      "Customers are responsible for providing accurate shipping and recipient information. Where special storage or handling conditions apply, customers are responsible for ensuring suitable arrangements are available upon delivery."
     ]
   },
   {
@@ -159,8 +149,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-9",
     title: "9. Inspection and Acceptance",
     paragraphs: [
-      "Customers must inspect all delivered goods promptly upon receipt. Any claims for shortages, damaged packaging, or non-conforming items must be communicated in writing within seven (7) business days of physical delivery.",
-      "Failure to report discrepancies within this timeframe shall constitute definitive acceptance of the shipment as delivered."
+      "Customers must inspect delivered goods promptly upon receipt. Claims for shortages, damaged packaging or non-conforming items must be communicated in writing within seven business days of physical delivery.",
+      "Failure to report discrepancies within this period constitutes acceptance of the shipment as delivered."
     ]
   },
   {
@@ -168,8 +158,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-10",
     title: "10. Title and Risk of Loss",
     paragraphs: [
-      "Risk of loss or damage to products passes to the customer upon handover of goods to the shipping carrier or freight forwarder.",
-      "Title to products remains with B2B Peps until all associated invoice balances and applicable delivery fees have been settled in full."
+      "Risk of loss or damage passes to the customer when the goods are handed to the shipping carrier or freight forwarder.",
+      "Title to the products remains with B2B Peps until all associated invoice balances and applicable delivery fees have been paid in full."
     ]
   },
   {
@@ -177,8 +167,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-11",
     title: "11. Intellectual Property & Brand Protection",
     paragraphs: [
-      "All trademarks, content, scientific documentation, graphics, and technical schemas on this website remain the proprietary intellectual property of B2B Peps or its licensors.",
-      "Unauthorized reproduction, commercial redistribution, scraping, or framing of website assets without prior written consent is strictly prohibited."
+      "Trademarks, content, scientific documentation, graphics and technical materials on this website are the intellectual property of B2B Peps or its licensors.",
+      "Unauthorised reproduction, commercial redistribution, scraping or framing of website materials without prior written consent is prohibited."
     ]
   },
   {
@@ -186,8 +176,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-12",
     title: "12. Limitation of Liability",
     paragraphs: [
-      "To the maximum extent permitted by applicable law, B2B Peps shall not be liable for any indirect, consequential, punitive, or special damages, or loss of research data, clinical trials, business profits, or goodwill arising from the purchase, handling, or use of any supplied products.",
-      "In all circumstances, our maximum aggregate liability shall be limited strictly to the net invoice amount paid by the customer for the specific product giving rise to the claim."
+      "To the maximum extent permitted by applicable law, B2B Peps shall not be liable for indirect, consequential, punitive or special damages, or for loss of research data, clinical trials, business profits or goodwill arising from the purchase, handling or use of supplied products.",
+      "To the extent permitted by applicable law, our aggregate liability is limited to the net invoice amount paid by the customer for the specific product giving rise to the claim."
     ]
   },
   {
@@ -195,7 +185,7 @@ const TERMS_SECTIONS = [
     id: "terms-sec-13",
     title: "13. Indemnification & Compliance",
     paragraphs: [
-      "The customer agrees to defend, indemnify, and hold harmless B2B Peps, its officers, directors, employees, and agents against any claims, liabilities, penalties, or legal fees resulting from improper handling, unapproved non-research utilization, or regulatory non-compliance on the customer's part."
+      "The customer agrees to defend, indemnify and hold harmless B2B Peps, its officers, directors, employees and agents against claims, liabilities, penalties or legal fees resulting from improper handling, unauthorised non-research use or regulatory non-compliance on the customer's part."
     ]
   },
   {
@@ -203,7 +193,7 @@ const TERMS_SECTIONS = [
     id: "terms-sec-14",
     title: "14. Force Majeure",
     paragraphs: [
-      "Neither party shall be held in breach of these terms for failure or delay in performance caused by events beyond reasonable control, including acts of God, embargoes, export/import bans, civil disturbances, strikes, or transportation network interruptions."
+      "Neither party shall be held in breach of these terms for a failure or delay in performance caused by circumstances beyond its reasonable control, including natural disasters, war, embargoes, import or export bans, civil disturbances, strikes or transport disruption."
     ]
   },
   {
@@ -211,16 +201,8 @@ const TERMS_SECTIONS = [
     id: "terms-sec-15",
     title: "15. Severability and Modifications",
     paragraphs: [
-      "If any provision within these Terms & Conditions is found to be unenforceable or invalid by a court of competent jurisdiction, the remaining clauses shall continue in full force and effect.",
-      "We reserve the right to revise these terms periodically. Continued use of the service or ordering following publication of revised terms constitutes binding acceptance."
-    ]
-  },
-  {
-    num: 16,
-    id: "terms-sec-16",
-    title: "16. Governing Law & Jurisdiction",
-    paragraphs: [
-      "These Terms & Conditions and any commercial dispute arising hereunder shall be governed by and construed in accordance with standard international commercial law and the applicable laws of our registered domicile, excluding conflict of law principles."
+      "If a court of competent jurisdiction finds any provision of these terms unenforceable or invalid, the remaining provisions shall continue in full force and effect.",
+      "We reserve the right to revise these terms periodically. Continued use of the service or ordering following publication of revised terms constitutes acceptance of those terms."
     ]
   }
 ];
@@ -263,7 +245,7 @@ export default function LegalModal({ type, onClose, onSwitchType }: LegalModalPr
   const isDisclaimer = type === "disclaimer";
   const title = isDisclaimer ? "Research Use & Legal Disclaimer" : "Terms & Conditions";
   const subtitle = isDisclaimer
-    ? "Official Enterprise Laboratory & Regulatory Disclosure"
+    ? "B2B Peps Research-Use Policy"
     : "Standard Commercial Procurement & Supply Terms";
 
   return (

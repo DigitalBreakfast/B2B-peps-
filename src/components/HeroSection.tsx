@@ -19,8 +19,7 @@ interface HeroSectionProps {
 const TRUST_PARTNERS = [
   "Research Institutions",
   "Biotechnology Companies",
-  "Clinics",
-  "Wellness Brands",
+  "Laboratories",
   "Distributors",
   "Commercial Partners"
 ];
@@ -341,7 +340,7 @@ export default function HeroSection({ onNavigate, theme }: HeroSectionProps) {
                 isDark ? "text-neutral-300 font-light" : "text-slate-600 font-normal"
               }`}
             >
-              Supporting biotechnology companies, research institutions, clinics, distributors, and wellness businesses with premium peptides, rigorous quality standards, and dependable international supply to support scientific innovation.
+              Supporting biotechnology companies, research institutions and distributors with peptides for laboratory research, access to analytical documentation and dependable international supply.
             </motion.p>
 
             {/* CTA ROW */}
@@ -497,13 +496,10 @@ export default function HeroSection({ onNavigate, theme }: HeroSectionProps) {
                 }`}
               >
                 <div className="flex flex-col items-center text-center space-y-1.5 mb-5">
-                  <span className="font-mono text-[9px] uppercase tracking-[0.25em] font-extrabold text-emerald-400">
-                    TRUSTED BY
-                  </span>
                   <h3 className={`font-sans text-base font-semibold tracking-tight ${
                     isDark ? "text-white" : "text-slate-900"
                   }`}>
-                    Global Partners & Institutions
+                    Who We Work With
                   </h3>
                 </div>
 
@@ -554,7 +550,7 @@ export default function HeroSection({ onNavigate, theme }: HeroSectionProps) {
             <span className={`font-mono text-[9.5px] sm:text-[10.5px] uppercase tracking-[0.18em] sm:tracking-[0.2em] font-bold text-center sm:text-left ${
               isDark ? "text-neutral-300" : "text-slate-600"
             }`}>
-              Trusted By Global Partners & Institutions
+              Who We Work With
             </span>
           </div>
 

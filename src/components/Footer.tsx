@@ -121,7 +121,7 @@ export default function Footer({ onNavClick, onOpenLegalModal }: FooterProps) {
                 isDark ? "text-emerald-400/80" : "text-teal-700"
               }`}
             >
-              Direct Sourcing Inquiries
+              Direct Sourcing Enquiries
             </div>
             <div className="flex flex-wrap gap-2.5 w-full sm:w-auto">
               {/* Email */}
@@ -232,13 +232,13 @@ export default function Footer({ onNavClick, onOpenLegalModal }: FooterProps) {
                   }`}
                 >
                   <p>
-                    All products are supplied strictly for laboratory research and analytical purposes only. They are not intended for human or veterinary use, consumption, clinical use, diagnostic use or therapeutic application.
+                    All products offered through this catalogue are supplied for laboratory research and analytical purposes only. They are not intended for human or veterinary administration, consumption, diagnosis, treatment or other clinical use.
                   </p>
                   <p>
-                    Product availability and permitted uses may vary by jurisdiction. Customers are responsible for ensuring that the purchase, importation, possession and use of any product complies with all applicable laws, regulations and requirements in their jurisdiction and the jurisdiction of delivery.
+                    Product availability and permitted uses vary by jurisdiction. Customers are responsible for meeting the legal requirements that apply to their purchase, importation, possession, handling and use of the products.
                   </p>
                   <p>
-                    Information provided on this website is for general research and product-information purposes only and does not constitute medical, clinical or regulatory advice.
+                    Information on this website is provided for research and product-information purposes only. It does not constitute medical, clinical or regulatory advice.
                   </p>
                 </div>
               </motion.div>

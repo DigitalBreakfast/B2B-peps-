@@ -62,7 +62,7 @@ export default function AboutUs({}: AboutUsProps) {
               <p className={`text-base sm:text-lg md:text-xl font-normal leading-relaxed max-w-2xl ${
                 isDark ? "text-neutral-300" : "text-slate-600"
               }`}>
-                We entered this space for a simple reason: we encountered the problem ourselves.
+                We entered this market because we had experienced the sourcing problem ourselves.
               </p>
             </motion.div>
 
@@ -111,7 +111,7 @@ export default function AboutUs({}: AboutUsProps) {
             <p className={`text-base sm:text-lg md:text-xl font-normal leading-relaxed ${
               isDark ? "text-neutral-200" : "text-slate-700"
             }`}>
-              Having followed the development of the research peptide market closely over the past several years, we experienced first-hand how difficult it could be to consistently access quality research-grade products.
+              Finding a supplier for an initial order was one challenge. Knowing where the material came from, what documentation accompanied it and whether we could obtain the same specification again took considerably more work.
             </p>
 
             {/* Visual Focal Point: Large Visual Pull Quote */}
@@ -128,7 +128,7 @@ export default function AboutUs({}: AboutUsProps) {
                 <p className={`font-sans text-lg sm:text-xl md:text-2xl font-semibold tracking-tight leading-relaxed italic ${
                   isDark ? "text-emerald-300" : "text-teal-900"
                 }`}>
-                  &ldquo;Finding reliable sources. Knowing where products came from. Getting clear communication. Maintaining consistency. Navigating changing suppliers and pricing.&rdquo;
+                  &ldquo;When suppliers changed their pricing or stopped responding, we had to start the search again.&rdquo;
                 </p>
               </blockquote>
             </div>
@@ -137,7 +137,7 @@ export default function AboutUs({}: AboutUsProps) {
             <p className={`text-base sm:text-lg md:text-xl font-normal leading-relaxed ${
               isDark ? "text-neutral-200" : "text-slate-700"
             }`}>
-              That experience made one thing clear: there was a need for a supply partner that could offer greater reliability, transparency and consistency.
+              We wanted a partner who could answer practical questions, communicate clearly and take responsibility for following an order through to delivery.
             </p>
           </motion.div>
         </section>
@@ -192,10 +192,10 @@ export default function AboutUs({}: AboutUsProps) {
                 isDark ? "text-neutral-300" : "text-slate-600"
               }`}>
                 <p>
-                  Our pharmaceutical background, global sourcing and distribution experience, and established international network gave us the foundation to approach the problem differently.
+                  Our pharmaceutical background, experience in global sourcing and distribution, and established international network gave us the foundation to build that service.
                 </p>
                 <p>
-                  We recognised that this rapidly growing market needed reliable supply infrastructure to support its continued development.
+                  As the research peptide market grew, we saw an opportunity to bring sourcing, documentation and fulfilment together. A customer could then discuss a product specification, a testing request and a delivery requirement with the same team.
                 </p>
               </div>
             </motion.div>
@@ -233,13 +233,13 @@ export default function AboutUs({}: AboutUsProps) {
                   isDark ? "text-neutral-300" : "text-slate-600"
                 }`}>
                   <p>
-                    Our aim is to make it easier for businesses and researchers operating in this space to access the products they need without having to navigate the same challenges we encountered ourselves.
+                    Our aim is to make it easier for businesses and researchers to access the products they need without having to navigate the same challenges we encountered ourselves.
                   </p>
                   <p>
-                    We have built relationships with trusted supply partners and developed a network that allows us to source products, support testing requirements and provide additional solutions as our customers&apos; needs evolve.
+                    We have built relationships with supply partners that allow us to source products, support testing requests and offer additional services as customers&apos; requirements evolve.
                   </p>
                   <p>
-                    We want our customers to spend less time worrying about where their next product is coming from, and more time focused on the work and businesses that are driving this industry forward.
+                    We want our customers to spend less time worrying about where their next product is coming from and more time focused on the work they set out to do.
                   </p>
                 </div>
               </div>
@@ -285,17 +285,17 @@ export default function AboutUs({}: AboutUsProps) {
               <h2 className={`font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight ${
                 isDark ? "text-white" : "text-[#0B1B3D]"
               }`}>
-                Supporting an Industry With Enormous Potential
+                Supporting a Developing Field
               </h2>
 
               <div className={`space-y-3.5 sm:space-y-4 text-base sm:text-lg leading-relaxed ${
                 isDark ? "text-neutral-300" : "text-slate-600"
               }`}>
                 <p>
-                  We believe research peptides have significant potential to contribute to scientific exploration across areas including metabolic health, longevity, recovery, aesthetics, performance and beyond.
+                  Peptide research spans areas as varied as metabolism, ageing, tissue biology, skin biology and neuroendocrinology. Each brings different requirements for sourcing, documentation and laboratory materials.
                 </p>
                 <p>
-                  The industry is still evolving, and there is much more to learn.
+                  Our ambition is to become a trusted global partner for businesses working with research peptides and to give those businesses a dependable point of contact as their requirements grow.
                 </p>
               </div>
             </motion.div>

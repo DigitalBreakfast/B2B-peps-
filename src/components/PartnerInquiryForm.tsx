@@ -22,25 +22,25 @@ const HELP_OPTIONS = [
   {
     id: "pricing",
     label: "Request Pricing",
-    description: "Wholesale tier pricing & custom batch quotations",
+    description: "Wholesale pricing and quotations for the quantities you require",
     icon: DollarSign,
   },
   {
     id: "catalogue",
     label: "Request Product Catalogue",
-    description: "Complete product catalogue & specifications",
+    description: "Product catalogue, available specifications and analytical documentation",
     icon: FileText,
   },
   {
     id: "meeting",
     label: "Request a Meeting",
-    description: "Direct video or phone consultation with our team",
+    description: "Arrange a video or phone call with our team",
     icon: Users,
   },
   {
     id: "general",
     label: "General Enquiry / Other",
-    description: "Volume supply, private label & logistics questions",
+    description: "Volume supply, private labelling, packaging and logistics questions",
     icon: HelpCircle,
   },
 ];
@@ -227,7 +227,7 @@ export default function PartnerInquiryForm({ prefilledPeptideName }: PartnerInqu
               Get in Touch with Our Team
             </h1>
             <p className="mt-4 font-sans text-sm sm:text-base text-neutral-400 leading-relaxed max-w-xl mx-auto">
-              Submit your inquiry below for wholesale pricing, full analytical catalogues, custom peptide specifications, or meeting requests.
+              Submit your enquiry for wholesale pricing, a product catalogue, custom peptide specifications or a meeting with our team. If you need documentation for a particular product or batch, include the details below.
             </p>
 
             {/* Direct Quick Contact Buttons */}
@@ -257,10 +257,10 @@ export default function PartnerInquiryForm({ prefilledPeptideName }: PartnerInqu
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-sky-500/30 bg-sky-950/20 hover:bg-sky-950/40 hover:border-sky-400/50 text-sky-300 transition-all text-xs font-mono min-h-[44px] cursor-pointer"
-                title="Telegram: +44 7414 219888"
+                title="Telegram: @b2bpeps"
               >
                 <Send className="h-4 w-4 text-sky-400" />
-                <span>Telegram: +44 7414 219888</span>
+                <span>Telegram: @b2bpeps</span>
               </a>
             </div>
           </motion.div>

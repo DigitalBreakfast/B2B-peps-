@@ -21,7 +21,7 @@ const PILLARS = [
     number: "01",
     id: "quality",
     title: "Research-Grade Supply",
-    description: "Products sourced to high manufacturing standards with an emphasis on purity, consistency, and reliability.",
+    description: "A growing range of peptides and related compounds for laboratory research, with product specifications and supporting documentation where available.",
     icon: ShieldCheck,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787484597/Peptide_vials_on_laboratory_bench_202608231659_sbfjag.jpg"
   },
@@ -29,7 +29,7 @@ const PILLARS = [
     number: "02",
     id: "supply",
     title: "Global Supply",
-    description: "Supporting commercial partners through dependable international sourcing, fulfilment, and logistics.",
+    description: "Supporting commercial partners through dependable international sourcing, fulfilment and logistics.",
     icon: Globe2,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787483821/Professionals_inspecting_pharmac__202608231645_fhynxm.jpg"
   },
@@ -37,7 +37,7 @@ const PILLARS = [
     number: "03",
     id: "expertise",
     title: "Product Knowledge",
-    description: "A technically informed approach to peptide sourcing, documentation, and product support.",
+    description: "Practical support with product selection, specifications and documentation before you place an order.",
     icon: Atom,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787483821/Engineers_inspecting_pharmaceuti__202608231646_xjish6.jpg"
   },
@@ -45,7 +45,7 @@ const PILLARS = [
     number: "04",
     id: "partnership",
     title: "Long-Term Partnerships",
-    description: "Focused on building lasting commercial relationships through responsiveness, transparency, and dependable service.",
+    description: "Lasting commercial relationships built on clear communication, transparency and dependable service.",
     icon: Handshake,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787483822/Researchers_reviewing_technical___202608231645_kpdre3.jpg"
   },
@@ -53,7 +53,7 @@ const PILLARS = [
     number: "05",
     id: "commercial",
     title: "Commercial Solutions",
-    description: "Private label programmes, branding, packaging, and scalable supply solutions designed for research-focused businesses.",
+    description: "Private labelling, branding, packaging and wholesale supply for research-focused businesses.",
     icon: PackageCheck,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787483822/Clever_Peps_peptide_manufacturin__202608231645_ut6wmc.jpg"
   },
@@ -61,7 +61,7 @@ const PILLARS = [
     number: "06",
     id: "documentation",
     title: "Quality & Testing",
-    description: "Batch-specific analytical documentation, independent testing support, and Certificates of Analysis, where available.",
+    description: "Batch-specific analytical documentation, independent testing support and certificates of analysis, where available.",
     icon: FileCheck2,
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787483821/Pharmaceutical_quality_control_d__202608231645_pritv6.jpg"
   }
@@ -183,7 +183,7 @@ export default function WhyPartnerSection({ onNavigate, theme }: WhyPartnerSecti
                 isDark ? "text-white" : "text-slate-900"
               }`}
             >
-              Why Leading Businesses Partner With B2B Peps
+              Why Businesses Partner With B2B Peps
             </motion.h2>
 
             {/* BODY COPY */}
@@ -196,7 +196,7 @@ export default function WhyPartnerSection({ onNavigate, theme }: WhyPartnerSecti
                 isDark ? "text-neutral-300 font-light" : "text-slate-600 font-normal"
               }`}
             >
-              Reliable sourcing is about more than product availability. It requires consistent quality, transparent documentation, dependable logistics, and a partner committed to supporting long-term growth.
+              Reliable sourcing requires clear specifications, transparent documentation, dependable logistics and a partner who understands what your organisation needs from one order to the next.
             </motion.p>
 
             {/* PRIMARY CTA */}

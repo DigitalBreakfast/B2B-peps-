@@ -121,12 +121,12 @@ export default function AgeVerificationModal({ onVerified }: AgeVerificationModa
                 <p className={`font-sans text-sm sm:text-[15px] leading-relaxed font-light ${
                   isDark ? "text-neutral-300" : "text-slate-600"
                 }`}>
-                  This portal contains high-purity investigational peptides, analytical reference standards, and technical specifications intended exclusively for accredited research institutions, licensed laboratories, and qualified commercial partners.
+                  This catalogue is intended for research institutions, laboratories and commercial partners sourcing products for laboratory research and analytical use. It contains product information, research profiles and technical specifications.
                 </p>
                 <p className={`font-sans text-xs leading-relaxed ${
                   isDark ? "text-neutral-400" : "text-slate-500"
                 }`}>
-                  You must be at least 21 years of age to enter and explore our research catalog.
+                  You must be at least 21 years of age to enter and explore the catalogue.
                 </p>
               </div>
 

@@ -44,8 +44,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "01",
     id: "weight-management",
-    title: "Weight Management & Metabolic",
-    description: "Peptides focused on metabolism, appetite regulation, glucose balance and body composition.",
+    title: "Metabolic Research",
+    description: "Compounds studied in appetite signalling, glucose metabolism, lipid metabolism and energy balance.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406358/Adipose_cells_glowing_microscopi__202608221913_stedur.jpg",
     code: "METABOLIC-SYS v9.1",
     tag: "Metabolic Signalling",
@@ -54,8 +54,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "02",
     id: "recovery-regeneration",
-    title: "Recovery & Regeneration",
-    description: "Peptides supporting tissue repair, recovery, healing and regenerative biology.",
+    title: "Tissue Repair & Regeneration",
+    description: "Peptides studied in cell migration, tissue repair, inflammatory signalling and regenerative biology.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406359/Regenerating_muscle_fibres_repai__202608221913_p9mg4g.jpg",
     code: "REGEN-MATRIX v8.2",
     tag: "Tissue Repair Assays",
@@ -64,8 +64,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "03",
     id: "longevity",
-    title: "Longevity & Cellular Health",
-    description: "Peptides centred on healthy ageing, cellular function, mitochondrial health and longevity.",
+    title: "Ageing & Cellular Biology",
+    description: "Compounds studied in cellular ageing, mitochondrial function, oxidative stress and DNA maintenance.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406360/Mitochondria_and_DNA_cellular_ag__202608221915_plb22x.jpg",
     code: "CELLULAR-REJ v4.4",
     tag: "Mitochondrial Dynamics",
@@ -74,8 +74,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "04",
     id: "growth-hormone",
-    title: "Growth Hormone & Performance",
-    description: "Peptides involved in growth hormone pathways, muscle physiology, performance and recovery.",
+    title: "Growth Hormone & Muscle Physiology",
+    description: "Peptides studied in growth hormone signalling, muscle biology, exercise physiology and cellular growth.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406358/Molecules_interacting_with_hormo__202608221914_g8apqb.jpg",
     code: "GH-SOMATO v6.1",
     tag: "Somatotropic Axis",
@@ -84,8 +84,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "05",
     id: "cognitive-health",
-    title: "Cognitive Health & Neurobiology",
-    description: "Peptides related to memory, learning, neuroprotection, sleep and brain function.",
+    title: "Cognition & Neurobiology",
+    description: "Peptides studied in learning, memory, neurotransmission, sleep regulation and neuronal signalling.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406358/Immune_cells_communicating_via_p__202608221914_r6hakf.jpg",
     code: "NEURO-SYNAPSE v8.3",
     tag: "Neurotrophic Factors",
@@ -94,8 +94,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "06",
     id: "aesthetics",
-    title: "Aesthetics, Skin & Hair",
-    description: "Peptides for skin health, collagen production, pigmentation, hair biology and cosmetic applications.",
+    title: "Skin & Hair Biology",
+    description: "Peptides studied in collagen biology, pigmentation, connective tissue and hair follicles.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406359/Skin_cross-section_revealing_der__202608221914_ydssbg.jpg",
     code: "DERMA-COLLAGEN v3.8",
     tag: "Extracellular Matrix",
@@ -104,8 +104,8 @@ const CATEGORIES: CategoryCardItem[] = [
   {
     number: "07",
     id: "hormonal-health",
-    title: "Hormonal & Sexual Health",
-    description: "Peptides supporting endocrine function, reproductive health, hormone balance and fertility.",
+    title: "Endocrine & Reproductive Biology",
+    description: "Compounds studied in hormone signalling, reproductive physiology, pituitary function and neuroendocrinology.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406358/Electrical_impulses_traveling_ne__202608221914_ki1dq3.jpg",
     code: "ENDOCRINE-MOD v5.5",
     tag: "Endocrine Regulation",
@@ -115,7 +115,7 @@ const CATEGORIES: CategoryCardItem[] = [
     number: "08",
     id: "research-support",
     title: "Research Support",
-    description: "Essential laboratory solutions and supporting products for peptide preparation and handling.",
+    description: "Laboratory solutions and consumables for peptide preparation and sample handling.",
     image: "https://res.cloudinary.com/ds5s7shuo/image/upload/v1787406358/Red_blood_cells_flowing_vessel_202608221914_zu9htw.jpg",
     code: "LAB-PRECISION v2.4",
     tag: "Reconstitution & Buffers",
@@ -186,7 +186,7 @@ export default function ResearchCategoriesPage({ onNavigate, onContactClick }: R
               isDark ? "text-neutral-300" : "text-slate-600"
             }`}
           >
-            Explore our portfolio of research-grade peptides across eight specialised areas of scientific research. Each category has been carefully curated to support researchers, clinics, laboratories and commercial partners with high-quality investigational compounds.
+            Explore our portfolio of research peptides, related compounds and laboratory supplies across eight specialised categories. Browse the compounds in each area, read about their research applications and enquire about specifications or analytical documentation.
           </motion.p>
 
         </div>
@@ -292,7 +292,7 @@ export default function ResearchCategoriesPage({ onNavigate, onContactClick }: R
           {/* Supporting Copy */}
           <div className="space-y-1 max-w-xl mx-auto">
             <p className={`font-sans text-sm sm:text-base ${isDark ? "text-neutral-300" : "text-slate-600"}`}>
-              Tell us what you're sourcing and the quantities you require.
+              Tell us what you're sourcing, the specifications you need and the quantities you require.
             </p>
             <p className={`font-sans text-sm sm:text-base ${isDark ? "text-neutral-300" : "text-slate-600"}`}>
               We'll prepare a quotation.
