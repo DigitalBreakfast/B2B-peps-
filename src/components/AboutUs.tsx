@@ -351,12 +351,12 @@ export default function AboutUs({}: AboutUsProps) {
               <h2 className={`font-sans text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight ${
                 isDark ? "text-emerald-400" : "text-teal-900"
               }`}>
-                Our ambition is simple.
+                A Dependable Point of Contact
               </h2>
               <p className={`font-sans text-base sm:text-lg md:text-xl font-medium leading-relaxed max-w-2xl mx-auto ${
                 isDark ? "text-neutral-200" : "text-slate-700"
               }`}>
-                To become a trusted global partner for businesses working with research peptides, and to help this promising industry reach its potential.
+                Our ambition is to become a trusted global partner for businesses working with research peptides, as their requirements grow.
               </p>
             </div>
           </motion.div>

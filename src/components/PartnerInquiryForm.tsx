@@ -696,7 +696,7 @@ export default function PartnerInquiryForm({ prefilledPeptideName }: PartnerInqu
                 {/* Confidentiality & Security footer */}
                 <div className="flex items-center justify-center gap-2 font-sans text-[11px] text-neutral-500 text-center pt-2">
                   <ShieldCheck className="h-4 w-4 text-emerald-400 shrink-0" />
-                  <span>All inquiries are confidential. For verified research, clinical, and institutional use only.</span>
+                  <span>All enquiries are confidential. For laboratory research and institutional use only.</span>
                 </div>
 
               </motion.form>
